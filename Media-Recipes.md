@@ -38,6 +38,7 @@ It’s recommended to store the N-C- buffer base as a filter-sterilized 4x stock
 
 # M9 Base Minimal Medium 
 
+
 ## Brief Description
 M9 is a defined minimal medium which is about as bare-bones as you can get. It provides phosphate, sulfur, magnesium, and calcium in the base construction. 
 
