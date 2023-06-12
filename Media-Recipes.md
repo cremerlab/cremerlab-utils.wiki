@@ -13,13 +13,13 @@ N-C- Minimal Medium is effectively a phosphate buffered base medium for growth o
 
 | Component | Concentration [mM] | Function | Vendor & Catalog Number |
 | --- | --- | --- | --- |
-| $K_2SO_4$ | 5.7 | Sulfate Source | Sigma-Aldrich: P0772-1KG |
-| $K_2HPO_4$ | 77.6 | Buffering + phosphate source |  |
-| $KH_2PO_4$ | 34.6 | Buffering + phosphate source |  |
-| $MgSO_4$ | 0.4 | Magnesium + sulfate source |  |
-| $NaCl$ | 43.1 | Sodium source |  |
+| $K_2SO_4$ | 5.7 | Sulfate Source | Sigma-Aldrich: P0772 |
+| $K_2HPO_4$ | 77.6 | Buffering + phosphate source | Sigma-Aldrich: P3786 |
+| $KH_2PO_4$ | 34.6 | Buffering + phosphate source | Sigma-Aldrich: P5655 |
+| $MgSO_4$ | 0.4 | Magnesium + sulfate source | Sigma-Aldrich: M2643 |
+| $NaCl$ | 43.1 | Sodium source + osmolarity control | Sigma-Aldrich: S3014 |
 | Carbon Source | Variable | Carbon source | Variable |
-| $NH_4Cl$ | 10 | Nitrogen Source |  |
+| $NH_4Cl$ | 10 | Nitrogen Source | Sigma-Aldrich: A9434 |
 | Micronutrients  | Variable | Trace element source | See note below |
 
 It’s recommended that you add micronutrients to ensure reproducibility between culturing as different water sources and different glasswares have different levels of purity. 
@@ -54,13 +54,13 @@ M9 is a defined minimal medium which is about as bare-bones as you can get. It p
 
 | Component | Concentration [mM] | Function | Vendor & Catalog Number |
 | --- | --- | --- | --- |
-| $Na_2HPO_4$ | 60 | Phosphate source and buffering | | 
-| $KH_2PO_4$ | 17 | Potassium + Phosphate source and buffering | |
-| $NaCl$ | 1.8 | Sodium chloride source and osmolarity control | |
-| $MgSO_4 \cdot 7 H_2O$ | 1 | Magnesium source | 
-| $CaCl_2$ | 0.1 | Calcium source | | 
+| $Na_2HPO_4$ | 60 | Phosphate source and buffering | Sigma-Aldrich: S5136| 
+| $KH_2PO_4$ | 17 | Potassium + Phosphate source and buffering | Sigma-Aldrich: P5655 |
+| $NaCl$ | 1.8 | Sodium chloride source and osmolarity control | Sigma-Aldrich: S3014 |
+| $MgSO_4 \cdot 7 H_2O$ | 1 | Magnesium source | Sigma-Aldrich: M2643 |
+| $CaCl_2$ | 0.1 | Calcium source | Sigma-Aldrich: C5670| 
 | Carbon Source | Variable | Carbon source | -- |
-| $NH_4Cl$ | 10 | Nitrogen source | | 
+| $NH_4Cl$ | 10 | Nitrogen source | Sigma-Aldrich: A9434 | 
 | Micronutrients | Variable | Trace Element Source | See note below |
 
 It’s recommended that you add micronutrients to ensure reproducibility between culturing as different water sources and different glasswares have different levels of purity. 
