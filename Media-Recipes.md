@@ -1,7 +1,9 @@
-This is a placeholder page for the media recipes.
+Below are summaries and recipes for various media frequently used in the lab. Unless otherwise noted, all media are appropriate for culturing *E. coli* among other common heterotrophic model organisms.
 
 
-# N-C- Base Minimal Medium
+
+<details>
+<summary> <h2> N-C- Base Minimal Medium </summary></h2>
 
 ## Brief Description
 
@@ -37,7 +39,13 @@ It’s recommended to store the N-C- buffer base as a filter-sterilized 4x stock
 | $NaCl$ | 5g |  |
 | dd $H_2O$ | to 500 mL |  |
 
-# M9 Base Minimal Medium
+</details>
+
+---
+
+<details>
+
+<summary> <h2> M9 Base Minimal Medium </h2></summary>
 
 ## Brief Description
 M9 is a defined minimal medium which is about as bare-bones as you can get. It provides phosphate, sulfur, magnesium, and calcium in the base construction. 
@@ -55,7 +63,6 @@ M9 is a defined minimal medium which is about as bare-bones as you can get. It p
 | $NH_4Cl$ | 10 | Nitrogen source | | 
 | Micronutrients | Variable | Trace Element Source | See note below |
 
-
 It’s recommended that you add micronutrients to ensure reproducibility between culturing as different water sources and different glasswares have different levels of purity. 
 
 ## Recipe
@@ -72,13 +79,20 @@ M9 base is typically stored as a 10X stock at room temperature without any added
 | $CaCl_2$ |  0.5 mL of a 1M stock | Add this component last |
 | $ddH_2O$ | to 500 mL | -- |
 
+</details>
 
-# Rich Defined Medium
+---
+
+<details>
+
+<summary> <h2> Rich Defined Medium </h2> </summary> 
 ## Brief Description
 ## Composition
 ## Recipe
+</details>
 
-# MOPS N-C- Medium
+<details>
+<summary> <h2> MOPS N-C- Medium </h2></summary> 
 ## Brief Description
 MOPS is another buffered medium that is more complete than N-C-, but is still minimal in its components. It has added iron in the form of $FeSO_4$ and uses MOPS as a buffering agent. Like N-C- Base medium, it's often stored as a 10X stock lacking N and C sources, which are added to the working medium when you're ready to grow. The phosphate source $K_2HPO_4$ is also added at this step and is *not* stored in the 10X medium stock.
 
@@ -92,11 +106,14 @@ MOPS is another buffered medium that is more complete than N-C-, but is still mi
 |$K_2SO_4$ | 27.6 | Sulfate  source | |
 |$CaCl_2$ |5 | Calcium Source | |
 |$NaCl$ | 500 | To control osmolaritiy |
-|
 
 ## Recipe
 
-# MOPS-Modified N-C- Medium
+</details>
+
+<details>
+<summary> <h2> MOPS-Modified Medium </h2></summary>
 ## Brief Description
 ## Composition
 ## Recipe
+</details>
