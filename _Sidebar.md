@@ -5,8 +5,8 @@
 ### Media Recipes 
 
 * [Trace Metal Mix (Micronutrients)]()
-* [N-C- Minimal Medium](https://github.com/cremerlab/cremerlab-utils/wiki/Media%20Recipes)
-* [M9 Minimal Medium]()
+* [N-C- Minimal Medium](https://github.com/cremerlab/cremerlab-utils/wiki/Media-Recipes#-n-c--base-minimal-medium-)
+* [M9 Minimal Medium](https://github.com/cremerlab/cremerlab-utils/wiki/Media-Recipes#-m9-base-minimal-medium-)
 * [M63 Minimal Medium]()
 * [MOPS Medium + MOPS Modified Medium]()
 * [RDM (Rich Defined Medium)]()
