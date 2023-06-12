@@ -1,7 +1,7 @@
 Below are summaries and recipes for various media frequently used in the lab. Unless otherwise noted, all media are appropriate for culturing *E. coli* among other common heterotrophic model organisms.
 
 # N-C- Base Minimal Medium 
----
+
 ## Brief Description
 
 N-C- Minimal Medium is effectively a phosphate buffered base medium for growth of heterotrophic microbes. It is typically stored as a 10X stock to which carbon and nitrogen sources are later added to make a complete medium capable of supporting microbial growth. It is a high-osmolarity medium, so care should be taken when adding in large amounts of Carbon and Nitrogen sources.
@@ -37,7 +37,7 @@ It’s recommended to store the N-C- buffer base as a filter-sterilized 4x stock
 | dd $H_2O$ | to 500 mL |  |
 
 # M9 Base Minimal Medium 
----
+
 ## Brief Description
 M9 is a defined minimal medium which is about as bare-bones as you can get. It provides phosphate, sulfur, magnesium, and calcium in the base construction. 
 
@@ -73,13 +73,13 @@ M9 base is typically stored as a 10X stock at room temperature without any added
 
 
 # Rich Defined Medium 
----
+
 ## Brief Description
 ## Composition
 ## Recipe
 
 # MOPS N-C- Medium 
----
+
 ## Brief Description
 MOPS is another buffered medium that is more complete than N-C-, but is still minimal in its components. It has added iron in the form of $FeSO_4$ and uses MOPS as a buffering agent. Like N-C- Base medium, it's often stored as a 10X stock lacking N and C sources, which are added to the working medium when you're ready to grow. The phosphate source $K_2HPO_4$ is also added at this step and is *not* stored in the 10X medium stock.
 
@@ -97,7 +97,7 @@ MOPS is another buffered medium that is more complete than N-C-, but is still mi
 ## Recipe
 
 # MOPS-Modified Medium 
----
+
 ## Brief Description
 ## Composition
 ## Recipe
