@@ -1,10 +1,7 @@
 Below are summaries and recipes for various media frequently used in the lab. Unless otherwise noted, all media are appropriate for culturing *E. coli* among other common heterotrophic model organisms.
 
-
-
-<details>
-<summary> <h2> N-C- Base Minimal Medium </summary></h2>
-
+# N-C- Base Minimal Medium 
+---
 ## Brief Description
 
 N-C- Minimal Medium is effectively a phosphate buffered base medium for growth of heterotrophic microbes. It is typically stored as a 10X stock to which carbon and nitrogen sources are later added to make a complete medium capable of supporting microbial growth. It is a high-osmolarity medium, so care should be taken when adding in large amounts of Carbon and Nitrogen sources.
@@ -39,14 +36,8 @@ It’s recommended to store the N-C- buffer base as a filter-sterilized 4x stock
 | $NaCl$ | 5g |  |
 | dd $H_2O$ | to 500 mL |  |
 
-</details>
-
+# M9 Base Minimal Medium 
 ---
-
-<details>
-
-<summary> <h2> M9 Base Minimal Medium </h2></summary>
-
 ## Brief Description
 M9 is a defined minimal medium which is about as bare-bones as you can get. It provides phosphate, sulfur, magnesium, and calcium in the base construction. 
 
@@ -79,20 +70,16 @@ M9 base is typically stored as a 10X stock at room temperature without any added
 | $CaCl_2$ |  0.5 mL of a 1M stock | Add this component last |
 | $ddH_2O$ | to 500 mL | -- |
 
-</details>
 
+
+# Rich Defined Medium 
 ---
-
-<details>
-
-<summary> <h2> Rich Defined Medium </h2> </summary> 
 ## Brief Description
 ## Composition
 ## Recipe
-</details>
 
-<details>
-<summary> <h2> MOPS N-C- Medium </h2></summary> 
+# MOPS N-C- Medium 
+---
 ## Brief Description
 MOPS is another buffered medium that is more complete than N-C-, but is still minimal in its components. It has added iron in the form of $FeSO_4$ and uses MOPS as a buffering agent. Like N-C- Base medium, it's often stored as a 10X stock lacking N and C sources, which are added to the working medium when you're ready to grow. The phosphate source $K_2HPO_4$ is also added at this step and is *not* stored in the 10X medium stock.
 
@@ -109,11 +96,10 @@ MOPS is another buffered medium that is more complete than N-C-, but is still mi
 
 ## Recipe
 
-</details>
-
-<details>
-<summary> <h2> MOPS-Modified Medium </h2></summary>
+# MOPS-Modified Medium 
+---
 ## Brief Description
 ## Composition
 ## Recipe
-</details>
+
+
