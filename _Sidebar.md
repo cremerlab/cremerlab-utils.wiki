@@ -1,8 +1,8 @@
 # Contents
 
 ## Recipes & Stocks
-<details>
-<summary> <h3> Media Recipes </h3></summary>
+
+### Media Recipes 
 
 * [Trace Metal Mix (Micronutrients)]()
 * [N-C- Minimal Medium](https://github.com/cremerlab/cremerlab-utils/wiki/Media%20Recipes)
