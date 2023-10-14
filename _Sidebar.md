@@ -37,6 +37,7 @@
 * [LacZ Miller Assay]()
 * [Azocasein Peptide Digestion Assay]()
 * [Periplasmic Protein Isolation]()
+* [Membrane Protein Isolation]()
 
 ### Cell Physiology
 * [Balanced Growth of *E. coli* in Test Tubes]()
