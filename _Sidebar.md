@@ -30,7 +30,7 @@
 * [FLP-FRT Transposition](https://github.com/cremerlab/cremerlab-utils/wiki/FLP-FRT-Recombination)
 
 ### Biochemistry
-* [Total Protein Quantification]()
+* [Total Protein Quantification](https://github.com/cremerlab/cremerlab-utils/wiki/Quantification-of-total-protein)
 * [Total RNA Quantification](https://github.com/cremerlab/cremerlab-utils/wiki/Quantification-of-total-RNA)
 * [RNA Isolation for Transcriptomics]()
 * [Total Drymass Quantification]()
