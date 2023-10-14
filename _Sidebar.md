@@ -31,7 +31,7 @@
 
 ### Biochemistry
 * [Total Protein Quantification]()
-* [Total RNA Quantification]()
+* [Total RNA Quantification](https://github.com/cremerlab/cremerlab-utils/wiki/Quantification-of-total-RNA)
 * [RNA Isolation for Transcriptomics]()
 * [Total Drymass Quantification]()
 * [LacZ Miller Assay]()
