@@ -36,7 +36,7 @@
 * [Total Drymass Quantification]()
 * [LacZ Miller Assay]()
 * [Azocasein Peptide Digestion Assay]()
-* [Periplasmic Protein Quantification]()
+* [Periplasmic Protein Quantification](https://github.com/cremerlab/cremerlab-utils/wiki/Quantification-of-Periplasm-Proteins)
 * [Membrane Protein Quantification](https://github.com/cremerlab/cremerlab-utils/wiki/Quantification-of-membrane-proteins)
 
 ### Cell Physiology
