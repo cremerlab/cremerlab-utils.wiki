@@ -36,8 +36,8 @@
 * [Total Drymass Quantification]()
 * [LacZ Miller Assay]()
 * [Azocasein Peptide Digestion Assay]()
-* [Periplasmic Protein Isolation]()
-* [Membrane Protein Isolation]()
+* [Periplasmic Protein Quantification]()
+* [Membrane Protein Quantification](https://github.com/cremerlab/cremerlab-utils/wiki/Quantification-of-membrane-proteins)
 
 ### Cell Physiology
 * [Balanced Growth of *E. coli* in Test Tubes]()
